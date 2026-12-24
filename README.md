@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hey, I'm AstroWave53
 
-<!--
-**AstroWave53/AstroWave53** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+There is no place like ~. Android developer.
 
-Here are some ideas to get you started:
+> Hey all — Data scientist | SQL | learning Polish & Danish | drums & writing 🚀
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Loves 3D printing
+- Trying to keep the plants alive
+- 🔨 Building a browser extension
+- 🧪 Exploring automation
+- R
+- C++ & Python
+- TypeScript, React & Node.js
+- SQL & PostgreSQL
+- Python
+- Julia
+- Python & Django
+
+_That's all for now — have a great day._
